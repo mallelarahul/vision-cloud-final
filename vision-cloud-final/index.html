@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vision Cloud - Revolutionary Enterprise Solutions">
+    <meta name="theme-color" content="#1a1410">
+    <title>Vision Cloud - Revolutionary Enterprise Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="header-wrapper">
+            <a href="#" class="logo">
+                Vision Cloud
+                <svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="34" height="34" style="filter:drop-shadow(0 0 5px rgba(217,119,6,0.5))">
+                    <defs>
+                        <linearGradient id="cg" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#d97706"/>
+                            <stop offset="50%" style="stop-color:#f59e0b"/>
+                            <stop offset="100%" style="stop-color:#f43f5e"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M48 37a9 9 0 0 0-1.5-17.9A13 13 0 0 0 22 26a7.5 7.5 0 0 0 1.5 14.8" fill="none" stroke="url(#cg)" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M23 42h20" stroke="url(#cg)" stroke-width="3" stroke-linecap="round"/>
+                    <ellipse cx="34" cy="32" rx="6" ry="4.5" fill="none" stroke="url(#cg)" stroke-width="2.2"/>
+                    <circle cx="34" cy="32" r="2" fill="url(#cg)"/>
+                    <path d="M52 19 a3.5 3.5 0 0 1 0 5.5" stroke="#f59e0b" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.85"/>
+                    <path d="M55.5 16 a7 7 0 0 1 0 11" stroke="#f59e0b" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.5"/>
+                </svg>
+            </a>
+
+            <!-- Desktop nav -->
+            <nav id="desktopNav">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#clients">Clients</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#contact-section">Contact Us</a></li>
+                </ul>
+                <button class="btn-nav" onclick="openLoginModal()">Login</button>
+            </nav>
+
+            <!-- Hamburger -->
+            <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <!-- Mobile nav -->
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#services" onclick="closeMobileNav()">Services</a>
+            <a href="#features" onclick="closeMobileNav()">Features</a>
+            <a href="#clients" onclick="closeMobileNav()">Clients</a>
+            <a href="#testimonials" onclick="closeMobileNav()">Reviews</a>
+            <a href="#contact-section" onclick="closeMobileNav()">Contact Us</a>
+            <button onclick="closeMobileNav(); openLoginModal()">Login</button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Revolutionary Enterprise Solutions</h1>
+                <p>Transform your business with cutting-edge cloud infrastructure. Secure, scalable, and designed for the future.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="document.getElementById('contact-section').scrollIntoView({behavior:'smooth'})">Get Started →</button>
+                    <button class="btn-secondary" onclick="alert('Demo scheduling coming soon!')">Schedule Demo ▶</button>
+                </div>
+            </div>
+            <div>
+                <div class="hero-visual">☁️</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item scroll-reveal"><h3>500+</h3><p>Enterprise Clients</p></div>
+            <div class="stat-item scroll-reveal"><h3>99.9%</h3><p>Uptime SLA</p></div>
+            <div class="stat-item scroll-reveal"><h3>2M+</h3><p>Data Points Daily</p></div>
+            <div class="stat-item scroll-reveal"><h3>24/7</h3><p>Expert Support</p></div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <h2>Our Comprehensive Services</h2>
+            <p>Industry-leading solutions designed to streamline operations and accelerate growth</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card scroll-reveal"><div class="service-icon">📊</div><h3>GST Report</h3><p>Automated compliance reporting with real-time tracking and comprehensive tax documentation.</p></div>
+            <div class="service-card scroll-reveal"><div class="service-icon">📄</div><h3>Invoicing</h3><p>Professional invoice generation with customizable templates and automated billing cycles.</p></div>
+            <div class="service-card scroll-reveal"><div class="service-icon">📈</div><h3>Project Tracking</h3><p>Real-time project management with milestone tracking and team collaboration tools.</p></div>
+            <div class="service-card scroll-reveal"><div class="service-icon">📦</div><h3>Inventory Management</h3><p>Intelligent inventory control with automated stock tracking and demand forecasting.</p></div>
+            <div class="service-card scroll-reveal"><div class="service-icon">📁</div><h3>Document Management</h3><p>Secure document storage with version control and enterprise-grade encryption.</p></div>
+            <div class="service-card scroll-reveal"><div class="service-icon">💰</div><h3>Expense Management</h3><p>Comprehensive expense tracking with automated categorization and real-time reporting.</p></div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+        <div class="features-content">
+            <div class="section-header"><h2>Why Choose Vision Cloud?</h2><p>Built for the modern enterprise</p></div>
+            <div class="features-grid">
+                <div><div class="feature-visual">📱</div></div>
+                <div class="features-text">
+                    <div class="features-list">
+                        <div class="feature-item scroll-reveal"><div class="feature-check">✓</div><div><h3>Intuitive Design</h3><p>Clean interface designed for all user types, maximizing productivity.</p></div></div>
+                        <div class="feature-item scroll-reveal"><div class="feature-check">✓</div><div><h3>Lightning Performance</h3><p>Optimized infrastructure ensuring rapid data processing and minimal latency.</p></div></div>
+                        <div class="feature-item scroll-reveal"><div class="feature-check">✓</div><div><h3>Unlimited Scalability</h3><p>Enterprise-grade infrastructure that grows with your business needs.</p></div></div>
+                        <div class="feature-item scroll-reveal"><div class="feature-check">✓</div><div><h3>Lightweight & Fast</h3><p>Optimized mobile app with minimal footprint that works on all devices.</p></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="app-download scroll-reveal">
+                <h2>Download Our Mobile App</h2>
+                <p>Access your workspace anywhere, anytime</p>
+                <div class="app-buttons">
+                    <a href="#" class="app-btn">▶ Google Play</a>
+                    <a href="#" class="app-btn">🍎 Apple App Store</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section class="clients" id="clients">
+        <div class="clients-container">
+            <h2>Trusted by Industry Leaders</h2>
+            <p class="clients-subtitle">Join 500+ enterprise clients relying on Vision Cloud</p>
+            <div class="carousel-wrapper">
+                <div class="carousel-inner">
+                    <!-- Set 1 -->
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#4285f4,#1f2937);font-size:1.3rem">G</div><div class="client-name">Google</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#00a4ef,#7fba00);font-size:1.2rem">MS</div><div class="client-name">Microsoft</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#1877f2,#e7f3ff);color:#1877f2;font-size:1.2rem">f</div><div class="client-name">Meta</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#0071ce,#ffc220);color:#003;font-size:1.2rem">W</div><div class="client-name">Walmart</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#052c65,#e81b23);font-size:1rem">IBM</div><div class="client-name">IBM</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#ff9900,#146eb4);font-size:1.3rem">A</div><div class="client-name">Amazon</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#111,#555);font-size:1.3rem">🍎</div><div class="client-name">Apple</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#e60012,#f00);font-size:1.3rem">N</div><div class="client-name">Netflix</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#003da5,#06c);font-size:1.2rem">I</div><div class="client-name">Intel</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#f55,#ffc300);color:#000;font-size:0.85rem">ORA</div><div class="client-name">Oracle</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#00467f,#a5cc82);font-size:1rem">SF</div><div class="client-name">Salesforce</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#0066cc,#003366);font-size:0.85rem">JPM</div><div class="client-name">JPMorgan</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#1f2937,#374151);font-size:1rem">GS</div><div class="client-name">Goldman</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#003f5c,#00d4ff);font-size:0.85rem">BLK</div><div class="client-name">BlackRock</div></div>
+                    <!-- Set 2 (duplicate for seamless loop) -->
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#4285f4,#1f2937);font-size:1.3rem">G</div><div class="client-name">Google</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#00a4ef,#7fba00);font-size:1.2rem">MS</div><div class="client-name">Microsoft</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#1877f2,#e7f3ff);color:#1877f2;font-size:1.2rem">f</div><div class="client-name">Meta</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#0071ce,#ffc220);color:#003;font-size:1.2rem">W</div><div class="client-name">Walmart</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#052c65,#e81b23);font-size:1rem">IBM</div><div class="client-name">IBM</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#ff9900,#146eb4);font-size:1.3rem">A</div><div class="client-name">Amazon</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#111,#555);font-size:1.3rem">🍎</div><div class="client-name">Apple</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#e60012,#f00);font-size:1.3rem">N</div><div class="client-name">Netflix</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#003da5,#06c);font-size:1.2rem">I</div><div class="client-name">Intel</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#f55,#ffc300);color:#000;font-size:0.85rem">ORA</div><div class="client-name">Oracle</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#00467f,#a5cc82);font-size:1rem">SF</div><div class="client-name">Salesforce</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#0066cc,#003366);font-size:0.85rem">JPM</div><div class="client-name">JPMorgan</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#1f2937,#374151);font-size:1rem">GS</div><div class="client-name">Goldman</div></div>
+                    <div class="client-logo-carousel"><div class="client-logo" style="background:linear-gradient(135deg,#003f5c,#00d4ff);font-size:0.85rem">BLK</div><div class="client-name">BlackRock</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-container">
+            <h2>What Our Clients Say</h2>
+            <p class="testimonials-subtitle">Trusted by enterprises across the globe</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card scroll-reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Vision Cloud transformed our operations. The interface is intuitive and support is absolutely exceptional."</p>
+                    <div class="testimonial-author"><div class="author-avatar"></div><div class="author-info"><h4>Rajesh Kumar</h4><p>Operations Director</p></div></div>
+                </div>
+                <div class="testimonial-card scroll-reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Best cloud solution we've invested in. Scalable, secure, and incredibly fast with great team support."</p>
+                    <div class="testimonial-author"><div class="author-avatar"></div><div class="author-info"><h4>Priya Sharma</h4><p>Tech Lead</p></div></div>
+                </div>
+                <div class="testimonial-card scroll-reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Outstanding product and every feature we needed. Cost-effective, reliable — a true game-changer for us."</p>
+                    <div class="testimonial-author"><div class="author-avatar"></div><div class="author-info"><h4>Amit Patel</h4><p>CEO</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="contact-section">
+        <div class="cta-content">
+            <h2>Ready to Transform?</h2>
+            <p>Join thousands of companies using Vision Cloud. Our expert team is ready to help you succeed.</p>
+            <button class="btn-cta" onclick="openContactModal()">Contact Us Now</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p>12800 Westridge Blvd, Suite 274</p>
+                <p>Frisco, TX 75035</p>
+                <p>United States</p>
+                <a href="tel:+919610401016">📞 +91 9610401016</a>
+                <a href="mailto:info@thevisionhouse.in">📧 info@thevisionhouse.in</a>
+            </div>
+            <div class="footer-section">
+                <h3>Explore</h3>
+                <a href="#services">Services</a>
+                <a href="#features">Features</a>
+                <a href="#clients">Clients</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#contact-section">Contact Us</a>
+                <a href="#" onclick="openLoginModal(); return false;">Sign In</a>
+            </div>
+            <div class="footer-section">
+                <h3>Admin Panels</h3>
+                <a href="#" onclick="showAdminPanel('superAdmin'); return false;">Super Admin</a>
+                <a href="#" onclick="showAdminPanel('admin'); return false;">Admin Panel</a>
+                <a href="#" onclick="showAdminPanel('moderator'); return false;">Moderator</a>
+                <a href="#" onclick="showAdminPanel('user'); return false;">User Login</a>
+            </div>
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe for updates and news about Vision Cloud.</p>
+                <div class="footer-newsletter">
+                    <input type="email" id="newsletterEmail" placeholder="your@email.com">
+                    <button onclick="handleNewsletter()">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-links">
+                <a href="#services">Home</a>
+                <a href="#services">Services</a>
+                <a href="#features">Features</a>
+                <a href="#contact-section">Contact</a>
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+            </div>
+            <p>© 2024 Vision Cloud. All rights reserved. Enterprise Cloud Solutions.</p>
+        </div>
+    </footer>
+
+    <!-- LOGIN MODAL -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <h2>Welcome Back</h2>
+            <p style="color:var(--text-secondary);margin-bottom:1.5rem">Sign in to your Vision Cloud account</p>
+            <form id="loginForm" onsubmit="handleLogin(event)">
+                <div class="form-group"><label>Email Address</label><input type="email" id="login-email" placeholder="your@email.com" required></div>
+                <div class="form-group"><label>Password</label><input type="password" id="login-password" placeholder="Enter password" required></div>
+                <button type="submit" class="form-button">Sign In</button>
+            </form>
+            <div class="toggle-link"><a onclick="openForgotPasswordModal()">Forgot password?</a></div>
+            <div style="text-align:center;margin-top:1.8rem;padding-top:1.5rem;border-top:1px solid var(--glass-border)">
+                <p style="color:var(--text-secondary);margin-bottom:1rem">New to Vision Cloud?</p>
+                <button class="btn-secondary" onclick="openSignupModal()">Create Account</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FORGOT PASSWORD MODAL -->
+    <div id="forgotPasswordModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeForgotPasswordModal()">&times;</span>
+            <h2>Reset Password</h2>
+            <p style="color:var(--text-secondary);margin-bottom:1.5rem">Enter your email to receive a recovery link</p>
+            <form id="forgotPasswordForm" onsubmit="handleForgotPassword(event)">
+                <div class="form-group"><label>Email Address</label><input type="email" id="reset-email" placeholder="your@email.com" required></div>
+                <button type="submit" class="form-button">Send Recovery Email</button>
+            </form>
+            <div class="toggle-link"><a onclick="backToLogin()">← Back to Login</a></div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);padding:1.2rem;border-radius:12px;margin-top:1.5rem">
+                <p style="color:#10b981;font-size:0.88rem"><strong>ℹ️ Recovery link expires in 24 hours.</strong> Check your inbox including spam.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIGNUP MODAL -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSignupModal()">&times;</span>
+            <h2>Create Account</h2>
+            <p style="color:var(--text-secondary);margin-bottom:1.5rem">Join Vision Cloud today — it's free</p>
+            <form id="signupForm" onsubmit="handleSignup(event)">
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+                    <div class="form-group"><label>First Name</label><input type="text" id="signup-firstname" placeholder="John" required></div>
+                    <div class="form-group"><label>Last Name</label><input type="text" id="signup-lastname" placeholder="Doe" required></div>
+                </div>
+                <div class="form-group"><label>Email Address</label><input type="email" id="signup-email" placeholder="your@email.com" required></div>
+                <div class="form-group"><label>Phone Number</label><input type="tel" id="signup-phone" placeholder="+1 (555) 000-0000"></div>
+                <div class="form-group"><label>Company / Organization</label><input type="text" id="signup-company" placeholder="Your Company Name"></div>
+                <div class="form-group"><label>Password</label><input type="password" id="signup-password" placeholder="Min. 8 characters" required minlength="8"></div>
+                <div class="form-group"><label>Confirm Password</label><input type="password" id="signup-confirm" placeholder="Re-enter password" required minlength="8"></div>
+                <div style="display:flex;align-items:flex-start;gap:0.8rem;margin-bottom:1.5rem">
+                    <input type="checkbox" id="signup-terms" required style="margin-top:3px;accent-color:var(--accent-terracotta);width:16px;height:16px;cursor:pointer;flex-shrink:0">
+                    <label for="signup-terms" style="color:var(--text-secondary);font-size:0.88rem;cursor:pointer">
+                        I agree to the <a href="#" style="color:var(--accent-gold)">Terms of Service</a> and <a href="#" style="color:var(--accent-gold)">Privacy Policy</a>
+                    </label>
+                </div>
+                <button type="submit" class="form-button">Create My Account</button>
+            </form>
+            <div id="signup-success" style="display:none;background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);padding:1.5rem;border-radius:14px;text-align:center;margin-top:1rem">
+                <p style="color:#10b981;font-size:1.05rem;font-weight:700">🎉 Account Created Successfully!</p>
+                <p style="color:var(--text-secondary);margin-top:0.5rem;font-size:0.88rem">Welcome to Vision Cloud. Redirecting to login...</p>
+            </div>
+            <div style="text-align:center;margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid var(--glass-border)">
+                <p style="color:var(--text-secondary)">Already have an account? <a onclick="switchToLogin()" style="color:var(--accent-gold);cursor:pointer;font-weight:700">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT MODAL -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeContactModal()">&times;</span>
+            <h2>Get In Touch</h2>
+            <p style="color:var(--text-secondary);margin-bottom:1.5rem">We're here to help. Fill in your details below.</p>
+            <form id="contactForm" onsubmit="handleContact(event)">
+                <div class="form-group"><label>Full Name</label><input type="text" id="contact-name" placeholder="John Doe" required></div>
+                <div class="form-group"><label>Email Address</label><input type="email" id="contact-email" placeholder="your@email.com" required></div>
+                <div class="form-group"><label>Phone Number</label><input type="tel" id="contact-phone" placeholder="+1 (555) 000-0000"></div>
+                <div class="form-group">
+                    <label>Subject</label>
+                    <select id="contact-subject" required>
+                        <option value="">Select a subject</option>
+                        <option>Sales Inquiry</option>
+                        <option>Technical Support</option>
+                        <option>Partnership</option>
+                        <option>Feedback</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>Message</label><textarea id="contact-message" placeholder="Tell us how we can help..." required></textarea></div>
+                <button type="submit" class="form-button">Send Message</button>
+            </form>
+            <div class="contact-info" style="margin-top:2rem">
+                <h3 style="font-size:1.1rem;background:var(--gradient-sunset);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:1.2rem">📍 Our Address</h3>
+                <div class="contact-detail"><div class="contact-detail-icon">🏢</div><div class="contact-detail-text">12800 Westridge Blvd, Suite 274<br>Frisco, TX 75035<br>United States</div></div>
+                <div class="contact-detail"><div class="contact-detail-icon">📞</div><div class="contact-detail-text"><a href="tel:+919610401016">+91 9610401016</a></div></div>
+                <div class="contact-detail"><div class="contact-detail-icon">📧</div><div class="contact-detail-text"><a href="mailto:info@thevisionhouse.in">info@thevisionhouse.in</a></div></div>
+                <div class="contact-detail"><div class="contact-detail-icon">🕐</div><div class="contact-detail-text"><strong>Mon–Fri:</strong> 9AM–6PM &nbsp;|&nbsp; <strong>Sat:</strong> 10AM–4PM &nbsp;|&nbsp; <strong>Sun:</strong> Closed</div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUPER ADMIN MODAL -->
+    <div id="superAdminModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="document.getElementById('superAdminModal').classList.remove('show')">&times;</span>
+            <h2>🔐 Super Admin</h2>
+            <p style="color:var(--text-secondary);margin-bottom:1.5rem">Enterprise-level system administration</p>
+            <form onsubmit="handleSuperAdminLogin(event)">
+                <div class="form-group"><label>Admin ID</label><input type="text" placeholder="ADM-XXXX-XXXX" required></div>
+                <div class="form-group"><label>Corporate Email</label><input type="email" placeholder="admin@visioncloud.com" required></div>
+                <div class="form-group"><label>Master Password</label><input type="password" placeholder="Enter master password" required></div>
+                <div class="form-group"><label>Two-Factor Code</label><input type="text" placeholder="6-digit code" maxlength="6" required></div>
+                <button type="submit" class="form-button">🔓 Unlock System</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ADMIN MODAL -->
+    <div id="adminModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="document.getElementById('adminModal').classList.remove('show')">&times;</span>
+            <h2>⚙️ Admin Panel</h2>
+            <p style="color:var(--text-secondary);margin-bottom:1.5rem">Team management and organization settings</p>
+            <form onsubmit="handleAdminLogin(event)">
+                <div class="form-group"><label>Admin Email</label><input type="email" placeholder="admin@company.com" required></div>
+                <div class="form-group"><label>Password</label><input type="password" placeholder="Enter password" required></div>
+                <div class="form-group"><label>Organization</label><input type="text" placeholder="Your organization" required></div>
+                <div class="form-group"><label>Department</label><select required><option value="">Select department</option><option>Operations</option><option>Finance</option><option>Human Resources</option><option>IT & Systems</option><option>Sales</option></select></div>
+                <button type="submit" class="form-button">📊 Access Dashboard</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODERATOR MODAL -->
+    <div id="moderatorModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="document.getElementById('moderatorModal').classList.remove('show')">&times;</span>
+            <h2>📋 Moderator Panel</h2>
+            <p style="color:var(--text-secondary);margin-bottom:1.5rem">Content management and team monitoring</p>
+            <form onsubmit="handleModeratorLogin(event)">
+                <div class="form-group"><label>Username</label><input type="text" placeholder="your.username" required></div>
+                <div class="form-group"><label>Password</label><input type="password" placeholder="Enter password" required></div>
+                <div class="form-group"><label>Team Name</label><input type="text" placeholder="Your team" required></div>
+                <div class="form-group"><label>Role</label><select required><option value="">Select role</option><option>Content Moderator</option><option>Community Manager</option><option>Support Team</option><option>Quality Assurance</option></select></div>
+                <button type="submit" class="form-button">🎯 Access Board</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- USER LOGIN MODAL -->
+    <div id="userLoginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="document.getElementById('userLoginModal').classList.remove('show')">&times;</span>
+            <h2>👤 User Login</h2>
+            <p style="color:var(--text-secondary);margin-bottom:1.5rem">Access your personal workspace</p>
+            <form onsubmit="handleUserLogin(event)">
+                <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com" required></div>
+                <div class="form-group"><label>Password</label><input type="password" placeholder="Enter password" required></div>
+                <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:1.5rem"><input type="checkbox" id="remember-me" style="accent-color:var(--accent-terracotta);width:16px;height:16px"><label for="remember-me" style="color:var(--text-secondary);font-size:0.92rem">Remember me</label></div>
+                <button type="submit" class="form-button">🚀 Sign In to Workspace</button>
+            </form>
+            <div style="text-align:center;margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid var(--glass-border)">
+                <p style="color:var(--text-secondary)">Don't have an account? <a onclick="openSignupModal()" style="color:var(--accent-gold);cursor:pointer;font-weight:700">Create one</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADMIN PANEL FULL SCREENS -->
+    <div id="superAdminPanelContainer" class="admin-panel-container">
+        <div class="admin-header"><div class="admin-logo">🔐 Super Admin</div><button class="admin-back-btn" onclick="hideAdminPanel()">← Back to Main</button></div>
+        <div class="admin-content">
+            <div class="admin-panel-header"><h1>🔐 Super Admin Panel</h1><p>Enterprise-level system administration with complete control</p></div>
+            <div class="admin-login-container">
+                <h2>System Access</h2><p class="admin-login-description">Enter your super admin credentials</p>
+                <form onsubmit="handleSuperAdminLogin(event)">
+                    <div class="admin-security-badge">🔒 Enterprise Security Active</div>
+                    <div class="admin-form-group"><label>Admin ID</label><input type="text" placeholder="ADM-XXXX-XXXX" required></div>
+                    <div class="admin-form-group"><label>Corporate Email</label><input type="email" placeholder="admin@visioncloud.com" required></div>
+                    <div class="admin-form-group"><label>Master Password</label><input type="password" placeholder="Enter master password" required></div>
+                    <div class="admin-form-group"><label>Secret Key</label><input type="text" placeholder="Your secret key" required></div>
+                    <div class="admin-form-group"><label>Two-Factor Code</label><input type="text" placeholder="000000" maxlength="6" required></div>
+                    <div class="admin-checkbox-group"><input type="checkbox" required><label>I agree to security protocols and terms of use</label></div>
+                    <button type="submit" class="admin-form-button">🔓 Unlock System</button>
+                </form>
+                <div class="admin-info-box"><strong>🔐 Super Admin Access Includes:</strong>Complete system control, user management, billing, security configs, analytics, and enterprise reporting.</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="adminPanelContainer" class="admin-panel-container">
+        <div class="admin-header"><div class="admin-logo">⚙️ Admin Panel</div><button class="admin-back-btn" onclick="hideAdminPanel()">← Back to Main</button></div>
+        <div class="admin-content">
+            <div class="admin-panel-header"><h1>⚙️ Admin Panel</h1><p>Team management, organization oversight, and operations</p></div>
+            <div class="admin-login-container">
+                <h2>Admin Access</h2><p class="admin-login-description">Sign in to your dashboard</p>
+                <form onsubmit="handleAdminLogin(event)">
+                    <div class="admin-security-badge">🔒 Secure Connection</div>
+                    <div class="admin-form-group"><label>Admin Email</label><input type="email" placeholder="admin@company.com" required></div>
+                    <div class="admin-form-group"><label>Password</label><input type="password" placeholder="Enter password" required></div>
+                    <div class="admin-form-group"><label>Organization</label><input type="text" placeholder="Your organization" required></div>
+                    <div class="admin-form-group"><label>Department</label><select required><option value="">Select department</option><option>Operations</option><option>Finance</option><option>HR</option><option>IT</option><option>Sales</option></select></div>
+                    <div class="admin-form-group"><label>Employee ID</label><input type="text" placeholder="EMP-XXXX" required></div>
+                    <div class="admin-checkbox-group"><input type="checkbox"><label>Remember this device</label></div>
+                    <button type="submit" class="admin-form-button">📊 Access Dashboard</button>
+                </form>
+                <div class="admin-info-box"><strong>👥 Admin Features:</strong>Team management, project oversight, reports, budget tracking, permissions, and resource allocation.</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="moderatorPanelContainer" class="admin-panel-container">
+        <div class="admin-header"><div class="admin-logo">📋 Moderator Panel</div><button class="admin-back-btn" onclick="hideAdminPanel()">← Back to Main</button></div>
+        <div class="admin-content">
+            <div class="admin-panel-header"><h1>📋 Moderator Panel</h1><p>Content management, team monitoring, and quality assurance</p></div>
+            <div class="admin-login-container">
+                <h2>Moderator Access</h2><p class="admin-login-description">Access moderation dashboard</p>
+                <form onsubmit="handleModeratorLogin(event)">
+                    <div class="admin-security-badge">✅ Standard Security</div>
+                    <div class="admin-form-group"><label>Username</label><input type="text" placeholder="your.username" required></div>
+                    <div class="admin-form-group"><label>Password</label><input type="password" placeholder="Enter password" required></div>
+                    <div class="admin-form-group"><label>Team Name</label><input type="text" placeholder="Your team" required></div>
+                    <div class="admin-form-group"><label>Role</label><select required><option value="">Select role</option><option>Content Moderator</option><option>Community Manager</option><option>Support Team</option><option>Quality Assurance</option></select></div>
+                    <div class="admin-form-group"><label>Region</label><select required><option value="">Select region</option><option>North America</option><option>Europe</option><option>Asia Pacific</option><option>India</option></select></div>
+                    <div class="admin-checkbox-group"><input type="checkbox"><label>Stay logged in</label></div>
+                    <button type="submit" class="admin-form-button">🎯 Access Board</button>
+                </form>
+                <div class="admin-info-box"><strong>📋 Moderator Features:</strong>Content review, user monitoring, performance metrics, issue resolution, and reporting.</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="userPanelContainer" class="admin-panel-container">
+        <div class="admin-header"><div class="admin-logo">👤 User Portal</div><button class="admin-back-btn" onclick="hideAdminPanel()">← Back to Main</button></div>
+        <div class="admin-content">
+            <div class="admin-panel-header"><h1>👤 User Portal</h1><p>Access your workspace, projects, and collaboration tools</p></div>
+            <div class="admin-login-container">
+                <h2>User Login</h2><p class="admin-login-description">Sign in to your account</p>
+                <form onsubmit="handleUserLogin(event)">
+                    <div class="admin-security-badge">🔐 Your account is secure</div>
+                    <div class="admin-form-group"><label>Email Address</label><input type="email" placeholder="your@email.com" required></div>
+                    <div class="admin-form-group"><label>Password</label><input type="password" placeholder="Enter password" required></div>
+                    <div class="admin-checkbox-group"><input type="checkbox"><label>Remember me</label></div>
+                    <button type="submit" class="admin-form-button">🚀 Enter Workspace</button>
+                </form>
+                <div class="admin-info-box"><strong>📊 User Portal Features:</strong>View projects, manage tasks, collaborate, track progress, access documents, and receive notifications.</div>
+                <div class="admin-form-footer">Don't have an account? <a onclick="hideAdminPanel(); openSignupModal()">Create one</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a onclick="hideAdminPanel(); openForgotPasswordModal()">Forgot password?</a></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
